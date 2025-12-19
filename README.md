@@ -2,7 +2,7 @@
 
 This is a project to obtain all IP addresses in the RIR (Region Internet Register).
 
-## What is RIR?
+## What is RIR ?
 
 RIR is the Region Internet Register. There are five RIRs on one continent in the world.
 

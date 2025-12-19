@@ -1,0 +1,21 @@
+{
+  "name": "rir-gethering",
+  "version": "1.0.0",
+  "description": "This is a project to obtain all IP addresses in the RIR (Region Internet Register).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cybersafellc/rir-gethering.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/cybersafellc/rir-gethering/issues"
+  },
+  "homepage": "https://github.com/cybersafellc/rir-gethering#readme"
+}
